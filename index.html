@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بوابة الهكر ميادة</title>
+    <style>
+        body {
+            background-color: #000;
+            color: #0f0;
+            font-family: 'Courier New', Courier, monospace;
+            text-align: center;
+            padding-top: 15%;
+            margin: 0;
+            height: 100vh;
+            transition: background 0.5s ease; /* لتأثير تغيير الألوان */
+        }
+        h1 {
+            font-size: 3.5rem;
+            text-shadow: 0 0 15px #0f0;
+        }
+        button {
+            background-color: #0f0;
+            color: #000;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px #0f0;
+        }
+        button:hover {
+            background-color: #fff;
+            color: #000;
+            box-shadow: 0 0 20px #fff;
+        }
+        #status {
+            font-size: 1.5rem;
+            margin-top: 20px;
+            color: #ff0055;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>الهكر ميادة ☠️</h1> 
+    <p>اضغط على الزر لاستلام الرسالة الترحيبية المخصصة لكِ.</p>
+    
+    <button id="mainBtn" onclick="startPrank()">اضغط هنا</button>
+    
+    <div id="status"></div>
+
+    <script>
+        function startPrank() {
+            // إخفاء الزر لتجنب الضغط المتكرر
+            document.getElementById("mainBtn").style.display = "none";
+            
+            // سلسلة الرسائل المتتالية
+            alert("أهلاً بكِ في موقع ميادة التفاعلي الجديد! 😈");
+            alert("تحذير: لقد وقعتِ في فخ الهكر ميادة! هههههه");
+            
+            // تغيير جو الصفحة لإضافة دراما
+            document.body.style.backgroundColor = "#300"; // تحويل الخلفية لأحمر داكن
+            document.getElementById("status").innerText = "جاري سحب الصور والملفات... ⏳";
+
+            // تأخير بسيط قبل الرسالة الأخيرة لإيهام الضحية
+            setTimeout(function() {
+                alert("امزح معكِ! شكراً لمروركِ الرائع وصداقتكِ الكريمة! 😂❤️");
+                document.body.style.backgroundColor = "#000"; // إعادة الشاشة لوضعها الطبيعي
+                document.getElementById("status").innerText = "تم اختراق قلبك بنجاح! 😉";
+            }, 2000); 
+        }
+    </script>
+
+</body>
+</html>
